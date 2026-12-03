@@ -1,7 +1,7 @@
 {
-  "version": "0.9.1",
-  "file": "mf-statistik-0.9.1.zip",
-  "sha256": "571144e17b1155b8bbeb9fcf85a814bb811d6055f522ef648aec88b7e43be1bc",
+  "version": "0.9.2",
+  "file": "mf-statistik-0.9.2.zip",
+  "sha256": "e0ef7704de99fc24cfb279d0b05e60c5330823fb649b6fb81453a12ba8074ec9",
   "date": "2026-12-03",
-  "notes": "Update-Weg vereinfacht und abgesichert:\n- Das Plugin liest jetzt die Datei `latest.json` im öffentlichen Paket-Repo statt der GitHub-Releases. Neue Versionen lassen sich so ohne Handarbeit auf GitHub veröffentlichen, und es gibt keine Abfrage-Grenze der GitHub-Schnittstelle (wichtig, wenn viele Kundenseiten auf einem Server liegen).\n- Jedes Update-Paket wird vor dem Einspielen anhand seiner Prüfsumme (SHA-256) kontrolliert. Ein beschädigtes oder verändertes Paket wird abgelehnt.\n- Die Paket-Adresse baut das Plugin selbst; aus `latest.json` kommt nur der Dateiname, der genau zur Version passen muss."
+  "notes": "Befunde aus Test und ChatGPT-Prüfung zu 0.9.1:\n- Ein Update für MF-Statistik wird nur noch aus dem eigenen Paket-Repo angenommen, auch wenn eine fremde Adresse im Update-Speicher von WordPress stünde. Ein von anderer Stelle bereits geladenes Paket wird ebenfalls auf die Prüfsumme kontrolliert.\n- Die Prüfsummen der letzten fünf Pakete werden gemerkt. Ein bereits angebotenes Update bleibt so einspielbar, auch wenn inzwischen eine noch neuere Version erschienen ist."
 }

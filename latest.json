@@ -1,7 +1,7 @@
 {
-  "version": "0.9.2",
-  "file": "mf-statistik-0.9.2.zip",
-  "sha256": "e0ef7704de99fc24cfb279d0b05e60c5330823fb649b6fb81453a12ba8074ec9",
-  "date": "2026-12-03",
-  "notes": "Befunde aus Test und ChatGPT-Prüfung zu 0.9.1:\n- Ein Update für MF-Statistik wird nur noch aus dem eigenen Paket-Repo angenommen, auch wenn eine fremde Adresse im Update-Speicher von WordPress stünde. Ein von anderer Stelle bereits geladenes Paket wird ebenfalls auf die Prüfsumme kontrolliert.\n- Die Prüfsummen der letzten fünf Pakete werden gemerkt. Ein bereits angebotenes Update bleibt so einspielbar, auch wenn inzwischen eine noch neuere Version erschienen ist."
+  "version": "0.10.1",
+  "file": "mf-statistik-0.10.1.zip",
+  "sha256": "2fdbee485736ac9769379b2d16565cae607c5d63cba012e60daf773e991033e8",
+  "date": "2026-12-04",
+  "notes": "0.10.1:\nBefunde aus Test und ChatGPT-Prüfung zu 0.10.0:\n- Eigene Ziele: Ein neues Ziel übernimmt nicht mehr versehentlich die Zahlen eines früher entfernten Ziels, dessen Name gleich anfängt (z. B. „Partner Zahnarzt Bonn“ nach „Partner Zahnarzt Berlin“). Nur bei genau gleichem Namen kommen die alten Zahlen zurück.\n- Datenbank-Update: Die Version 5 wird erst gemerkt, wenn die Spalte für die Ziele wirklich vergrößert ist; sonst wird es beim nächsten Laden erneut versucht.\n\n0.10.0:\nVerbesserungen nach dem Vorbild von Independent Analytics, Teil 1:\n- QR-Code je Kurzlink: Knopf „QR-Code“ in der Kurzlink-Liste. Laden als PNG (Druckgröße, für Word, Canva, E-Mail) oder SVG (für die Druckerei, beliebig groß), Link kopieren, testen. Der Code entsteht im Browser, ohne fremden Dienst, und führt auf den Kurzlink; das Ziel lässt sich später ändern, ohne neu zu drucken.\n- Eigene Ziele: bis zu 10 Ziele mit eigenem Namen (z. B. „Verbund: Endodontie“), erkannt an Link-Text oder CSS-Klasse. Je Ziel festlegbar, ob es als Kontakt zählt. Umbenennen behält die gezählten Werte.\n- Klicks auf fremde Websites: werden automatisch gezählt, je Website (nur der Name, z. B. „zahnaerztekammer.de“). Zählen nicht als Kontakt. Abschaltbar auf der Seite „Ziele“.\n- „Kontakte“ und Kontaktrate zählen nur noch Ziele mit dem Zeichen „Kontakt“ (die bisherigen fünf Ziele und eigene Ziele mit Häkchen).\n- Übersicht, Kampagnen und Monatsbericht zeigen eigene Ziele und fremde Websites nur, wenn sie im Zeitraum vorkamen. So bleiben die Tabellen schmal.\n- Datenbank-Stand 5: Platz für mehr Ziele je Besuch. Datenschutztext ergänzt."
 }
